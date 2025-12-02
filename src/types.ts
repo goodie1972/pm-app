@@ -44,23 +44,26 @@ export interface TrainingSession {
 }
 
 // Navigation Types
-export enum MainTab {
-  HOME = 'HOME',
-  PHOTOS = 'PHOTOS',
-  POINTS = 'POINTS',
-  PARTNERS = 'PARTNERS',
-  PROFILE = 'PROFILE'
-}
+// Replaced enum with const object to satisfy erasableSyntaxOnly and verbatimModuleSyntax
+export const MainTab = {
+  HOME: 'HOME',
+  PHOTOS: 'PHOTOS',
+  POINTS: 'POINTS',
+  PARTNERS: 'PARTNERS',
+  PROFILE: 'PROFILE'
+} as const;
+export type MainTab = typeof MainTab[keyof typeof MainTab];
 
-export enum SubView {
-  NONE = 'NONE',
-  COMPANY = 'COMPANY',
-  PRODUCTS = 'PRODUCTS',
-  PLAN = 'PLAN',
-  STORIES = 'STORIES',
-  TRAINING = 'TRAINING',
-  FAQ = 'FAQ'
-}
+export const SubView = {
+  NONE: 'NONE',
+  COMPANY: 'COMPANY',
+  PRODUCTS: 'PRODUCTS',
+  PLAN: 'PLAN',
+  STORIES: 'STORIES',
+  TRAINING: 'TRAINING',
+  FAQ: 'FAQ'
+} as const;
+export type SubView = typeof SubView[keyof typeof SubView];
 
 export interface CalendarEvent {
   id: string;

@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { PlayCircle, Video, Calendar, Copy, Monitor } from 'lucide-react';
-import { TrainingSession } from '../types';
+import type { TrainingSession } from '../types';
 import { Button } from '../components/Button';
 
 // Mock Data synced with Calendar

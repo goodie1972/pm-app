@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip as ReTooltip } from 'recharts';
-import { CheckCircle, TrendingUp, Users, Award, Car, Plane, Umbrella } from 'lucide-react';
+import { TrendingUp, Users, Award, Car, Plane, Umbrella } from 'lucide-react';
 
 // Adjusted to reflect realistic PM Marketing Plan structure
 const data = [

@@ -1,5 +1,6 @@
+
 import React, { useState } from 'react';
-import { ShieldCheck, Trophy, Globe, Microscope, FileCheck, Award, FlaskConical, CheckCircle2, Star, ExternalLink, Leaf } from 'lucide-react';
+import { ShieldCheck, Trophy, Globe, Microscope, FileCheck, Award, FlaskConical, CheckCircle2, ExternalLink, Leaf } from 'lucide-react';
 
 export const Company: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'background' | 'tech' | 'certs' | 'awards'>('background');

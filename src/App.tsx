@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Layout } from './components/Layout';
 import { Login } from './pages/Login';
 import { Home } from './pages/Home';
@@ -14,7 +14,8 @@ import { FAQ } from './pages/FAQ';
 import { PointsCalculator } from './pages/PointsCalculator';
 import { Partners } from './pages/Partners';
 import { AIAssistant } from './components/AIAssistant';
-import { MainTab, SubView, User } from './types';
+import { MainTab, SubView } from './types';
+import type { User } from './types';
 
 function App() {
   const [user, setUser] = useState<User | null>(null);

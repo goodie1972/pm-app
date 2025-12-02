@@ -1,6 +1,7 @@
+
 import React, { useState, useRef } from 'react';
 import { Camera, Lock, Globe, Heart } from 'lucide-react';
-import { PhotoPost } from '../types';
+import type { PhotoPost } from '../types';
 
 export const Photos: React.FC = () => {
   const [filter, setFilter] = useState<'ALL' | 'PRIVATE'>('ALL');

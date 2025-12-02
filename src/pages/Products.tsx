@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
-import { Product } from '../types';
-import { Filter, Star, ShoppingBag, Zap } from 'lucide-react';
+import type { Product } from '../types';
+import { Zap } from 'lucide-react';
 import { Button } from '../components/Button';
 
 // Data based on PM-International / FitLine Portfolio

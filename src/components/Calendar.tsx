@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
-import { ChevronLeft, ChevronRight, Plus, Calendar as CalendarIcon, Video } from 'lucide-react';
-import { CalendarEvent } from '../types';
+import { Plus, Calendar as CalendarIcon, Video } from 'lucide-react';
+import type { CalendarEvent } from '../types';
 
 export const CalendarWidget: React.FC = () => {
   const [viewMode, setViewMode] = useState<'WEEK' | 'MONTH'>('WEEK');

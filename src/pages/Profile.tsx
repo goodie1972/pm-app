@@ -1,6 +1,7 @@
+
 import React, { useState, useRef } from 'react';
-import { User as UserType } from '../types';
-import { Settings, LogOut, FileText, ShoppingCart, Award, Zap, TrendingUp, Users, ChevronRight, CreditCard, Camera } from 'lucide-react';
+import type { User as UserType } from '../types';
+import { Settings, LogOut, FileText, Award, TrendingUp, Users, ChevronRight, CreditCard, Camera } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 
 interface ProfileProps {

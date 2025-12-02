@@ -1,6 +1,6 @@
 
 import React, { useState } from 'react';
-import { Users, UserPlus, Phone, MessageCircle, MoreHorizontal, Clock, ChevronDown, ChevronRight, Search, Briefcase, Plus, Filter } from 'lucide-react';
+import { Users, UserPlus, Phone, MessageCircle, Clock, ChevronDown, ChevronRight, Search, Briefcase, Filter } from 'lucide-react';
 
 // --- Types for Partners Module ---
 
@@ -266,7 +266,7 @@ export const Partners: React.FC = () => {
                 <Clock className="w-4 h-4 text-pmGold" /> 近期回访记录
               </h3>
               <div className="space-y-4">
-                {FOLLOW_UPS.map((record, i) => (
+                {FOLLOW_UPS.map((record) => (
                   <div key={record.id} className="relative pl-4 border-l-2 border-gray-100 last:pb-0">
                     <div className={`absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full border-2 border-white ${record.status === 'COMPLETED' ? 'bg-green-400' : 'bg-orange-400'}`}></div>
                     <div className="flex justify-between items-start mb-1">
