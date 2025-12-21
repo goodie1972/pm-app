@@ -1,0 +1,9 @@
+
+{
+  "name": "势能 — 德国PM会员智囊平台",
+  "description": "专业的德国PM产品推广与会员管理平台",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

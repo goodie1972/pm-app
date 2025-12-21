@@ -22,11 +22,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-
-# Environment Variables (敏感信息，绝对不要上传)
-.env
-.env.*
-!.env.example
-
-# Vite specific
-coverage
